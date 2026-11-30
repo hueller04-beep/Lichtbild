@@ -1,2 +1,2 @@
 # Lichtbild
-Lichtbild Generator zum erstellen von 3d Drzckdateien
+Lichtbild Generator zum erstellen von 3d Druckdateien
